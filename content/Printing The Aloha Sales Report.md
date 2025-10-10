@@ -2,6 +2,7 @@ This guide shows you how to generate and print the Sales Report within the Aloha
 
 Important note regarding using Aloha Manager: It can be very slow to load each screen and window. If you believe you have completed a step correctly, but nothing is happening, give the program another minute to catch up.
 
+Hello
 
 ### Aloha Manager Home Page
 
